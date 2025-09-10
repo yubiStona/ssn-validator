@@ -1,0 +1,20 @@
+{
+  "name": "ssn-validator-js",
+  "version": "1.0.0",
+  "description": "A simple package to validate ssn numbers",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yubiStona/ssn-validator.git"
+  },
+  "keywords": ["ssn", "validation", "social security", "validator", "usa"],
+  "author": "Yubra Dhungana",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/yubiStona/ssn-validator/issues"
+  },
+  "homepage": "https://github.com/yubiStona/ssn-validator#readme"
+}
